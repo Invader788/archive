@@ -1,6 +1,6 @@
 # INFO
 
-My full gui system configuration for linux and BSD. 
+My dotfiles for Linux and BSD.
 
 
 
