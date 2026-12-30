@@ -160,11 +160,11 @@ if command -v zsh >/dev/null 2>&1; then
 fi
 
 
+cd ~/
 
-
-
-# Start DWM
-startx
+clear
+echo "Thank you for Installing InvaderWM!"
+echo "Run startx to launch InvaderWM"
 
 
 
