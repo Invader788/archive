@@ -2,9 +2,8 @@
 
 #include <X11/XF86keysym.h>
 
-/* =========================
- * APPEARANCE
- * ========================= */
+ // Appearence
+
 
 static const unsigned int borderpx = 1;
 static const unsigned int snap     = 32;
@@ -12,9 +11,7 @@ static const int showbar           = 1;
 static const int topbar            = 1;
 static const int user_bh           = 25;
 
-/* =========================
- * VANITYGAPS
- * ========================= */
+// Vanity Gaps
 
 static const unsigned int gappih = 12;
 static const unsigned int gappiv = 12;
@@ -27,9 +24,7 @@ static const int smartgaps = 0;
 #define FORCE_VSPLIT 1
 #include "vanitygaps.c"
 
-/* =========================
- * FONTS
- * ========================= */
+// Fonts
 
 static const char *fonts[] = {
     "MartianMono Nerd Font:style=Bold:size=12"
@@ -38,9 +33,7 @@ static const char *fonts[] = {
 static const char dmenufont[] =
     "MartianMono Nerd Font:size=14";
 
-/* =========================
- * COLORS (Uniform Ghost Bar)
- * ========================= */
+// Colors
 
 static const char col_bg[]      = "#000000";
 static const char col_bg2[]     = "#000000";
@@ -62,9 +55,7 @@ static const char *colors[][3] = {
 
 
 
-/* =========================
- * ALPHA (Fully Invisible Bar)
- * ========================= */
+// Alpha
 
 /* No bar background at all */
 static const unsigned int baralpha    = 0x00;
@@ -74,9 +65,8 @@ static const unsigned int alphas[][3] = {
     [SchemeNorm] = { OPAQUE, baralpha, borderalpha },
     [SchemeSel]  = { OPAQUE, baralpha, borderalpha },
 };
-/* =========================
- * TAGS
- * ========================= */
+
+// Tags
 
 static const char *tags[] = {
     "1",
@@ -84,9 +74,7 @@ static const char *tags[] = {
     "3",
 };
 
-/* =========================
- * RULES
- * ========================= */
+// Rules
 
 static const Rule rules[] = {
     { "feh",         NULL, NULL, 0,      1, -1 },
@@ -97,9 +85,7 @@ static const Rule rules[] = {
     { "Emacs",       NULL, NULL, 1 << 1, 0, -1 },
 };
 
-/* =========================
- * LAYOUTS
- * ========================= */
+// Layouts
 
 static const float mfact        = 0.72;
 static const int nmaster        = 1;
@@ -113,9 +99,7 @@ static const Layout layouts[] = {
     { "<->", NULL },
 };
 
-/* =========================
- * COMMANDS
- * ========================= */
+// Commands
 
 static const char *termcmd[] = {
     "alacritty",
@@ -138,9 +122,7 @@ static const char *flameshotcmd[] = {
     NULL
 };
 
-/* =========================
- * VOLUME CONTROLS
- * ========================= */
+// Volume Controls
 
 static const char *vol_up[] = {
     "/bin/sh",
@@ -163,9 +145,7 @@ static const char *vol_mute[] = {
     NULL
 };
 
-/* =========================
- * KEY DEFINITIONS
- * ========================= */
+// Key Definitions
 
 #define MODKEY Mod4Mask
 
@@ -178,9 +158,7 @@ static const char *vol_mute[] = {
 #define SHCMD(cmd) \
     { .v = (const char*[]){ "/bin/sh", "-c", cmd, NULL } }
 
-/* =========================
- * DMENU
- * ========================= */
+// Dmenu
 
 static char dmenumon[2] = "0";
 
@@ -194,9 +172,8 @@ static const char *dmenucmd[] = {
     "-sf", col_fg,
     NULL
 };
-/* =========================
- * KEYBINDINGS
- * ========================= */
+
+// Binds
 
 static const Key keys[] = {
 
@@ -250,9 +227,7 @@ static const Key keys[] = {
     { 0, XF86XK_AudioMute,        spawn, {.v = vol_mute } },
 };
 
-/* =========================
- * BUTTONS
- * ========================= */
+// Buttons
 
 static const Button buttons[] = {
     { ClkLtSymbol,  0,      Button1, setlayout,   {0} },
