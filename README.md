@@ -1,9 +1,6 @@
-# README
-
-My full gui system for linux and BSD 
-
 # INFO
 
-All separate configs added in there own repository.
+My full gui system configuration for linux and BSD. 
+
 
 
