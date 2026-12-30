@@ -1,9 +1,8 @@
 
 #!/bin/sh
 
-# --------------------------------------
 # Environment
-# --------------------------------------
+
 # Force dark theme for GTK applications
 export GTK_THEME=Adwaita:dark
 
@@ -28,18 +27,12 @@ export QT_QPA_PLATFORMTHEME=qt6ct
 export XDG_CURRENT_DESKTOP=dwm
 export XDG_SESSION_DESKTOP=dwm
 
-
-# --------------------------------------
 # Dark GTK theme
-# --------------------------------------
 
 gsettings set org.gnome.desktop.interface gtk-theme 'Adwaita:dark'
 gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
 
-
-# --------------------------------------
 # Wallpaper
-# --------------------------------------
 
 WALLPAPER="$HOME/InvaderWM/Archlinux/a.jpg"
 
@@ -53,29 +46,22 @@ if [ -f "$WALLPAPER" ]; then
 
 fi
 
-
-# --------------------------------------
 # Load Pywal colors
-# --------------------------------------
 
 if [ -f "$HOME/.cache/wal/colors.sh" ]; then
     . "$HOME/.cache/wal/colors.sh"
 fi
 
 
-# --------------------------------------
 # Picom
-# --------------------------------------
 
 if command -v picom >/dev/null 2>&1; then
     picom -b --config "$HOME/.config/picom/picom.conf"
 fi
 
 
-# --------------------------------------
-# DWM Blocks
-# --------------------------------------
 
+# dwmblocks
 (
     while :; do
         killall dwmblocks 2>/dev/null
@@ -86,8 +72,7 @@ fi
 ) &
 
 
-# --------------------------------------
-# Start DWM
-# --------------------------------------
+
+# Start dwm
 
 exec dwm
