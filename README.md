@@ -1,52 +1,8 @@
 
 
-# Build Instructions
-
-Note: Currently I only have the install script for ArchLinux.
-
-1. Clone github repository, having git installed on your system.
-   ```bash
-   git clone https://github.com/Invader788/InvaderWM
-   ```
-
-2. CD into the archive/ArchLinux directory.
-   ```bash
-   cd InvaderWM/ArchLinux
-   ```
-
-3. Make the install script executable and start the installation
-   ```bash
-   chmod +x install.sh
-   ./install
-   ```
 
 
 
-# Keyboard Shortcuts
-Open Terminal window (meta + t),
-Open Browser window (meta + b),
-Open File browser window (meta + f),
-Open dmenu (meta + d),
-Change window layout to master-stack (meta + s),
-Change window layout to dwindle (meta + w),
-Change window layout to Fibonacci sequence (meta + a),
-Change window layout to floating (meta + e),
-Swap window to master (meta + r),
-Push window(s) to the right (meta + l),
-Push window(s) to the left (meta + h),
-exit X (meta + shift + q),
-
-# Version Info 
-
-
-
-Change log:
-
-v1.2 
-
-New theming features!
-
-Volume info in dwmblocks
 
 ![LOGO](ArchLinux/Selection_001.png)
 # Legal
